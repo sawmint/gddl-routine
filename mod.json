@@ -1,0 +1,14 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "sawmint.gddl-routine",
+	"name": "GDDL Routine",
+	"version": "v1.0.0",
+	"developer": "sawmint",
+	"description": "Spots new hardests and fun levels tailored to your weaknesses.",
+	"resources": {"sprites": ["resources/routine.png"]},"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
